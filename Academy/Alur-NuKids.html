@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alur Ekosistem NuKids: Dompet Sekolah Berbasis Lightning - Nusachain Update</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+#navbar-iframe,.navbar,.navbar-ghost{display:none!important;height:0!important;visibility:hidden!important}
+body,.post-body,.entry-content,#main,.main,.post,.article{margin:0!important;padding:0!important;width:100%!important;max-width:100%!important}
+#nx-root,#nx-root *{margin:0;padding:0;box-sizing:border-box}
+#nx-root{--primary:#27ae60;--primary-dark:#1e8449;--bg-body:#fff;--bg-card:#fff;--bg-card-sub:#f8fafc;--text-main:#1e293b;--text-sub:#64748b;--bg-light:#f8fafc;--border:#e2e8f0;--title-green:#1e8449;--link-green:#27ae60;--btn-accent:#2ecc71;--link-blue:#3b82f6;--amber:#f5b301}
+#nx-root.dark-mode{--bg-body:#0f172a;--bg-card:#1e293b;--bg-card-sub:#0f172a;--text-main:#f8fafc;--text-sub:#94a3b8;--bg-light:#1e293b;--border:#334155;--title-green:#4ade80;--link-green:#4ade80;--btn-accent:#27ae60;--link-blue:#60a5fa}
+#nx-root,#nx-root .article-card,#nx-root footer,#nx-root .feature-card{transition:background-color .3s ease,color .3s ease,border-color .3s ease}
+#nx-root{display:block;width:100%;max-width:100%;container-type:inline-size;overflow-x:clip;font-family:'Inter','Segoe UI',Tahoma,sans-serif;color:var(--text-main);line-height:1.85;background:var(--bg-body)}
+#nx-root .top-bar{width:100%;background:var(--primary-dark);color:#fff;padding:10px 15px;font-size:.85rem;font-weight:600;line-height:1.5}
+#nx-root .top-bar-container{max-width:1250px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+#nx-root #topBarHelp{flex:1 1 220px;text-align:left}
+#nx-root .top-bar-controls{display:flex;align-items:center;gap:8px;margin-left:auto}
+#nx-root .lang-switch{display:flex;background:rgba(0,0,0,.2);border-radius:4px;padding:2px}
+#nx-root .lang-btn{background:transparent;border:none;color:rgba(255,255,255,.8);padding:2px 6px;font-size:.75rem;font-weight:700;cursor:pointer;border-radius:3px}
+#nx-root .lang-btn.active,#nx-root .lang-btn:hover{background:#fff;color:var(--primary-dark)}
+#nx-root .theme-toggle-btn{background:rgba(0,0,0,.2);border:none;color:#fff;width:28px;height:28px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#nx-root .container{width:100%;max-width:none;margin:0;padding:0}
+#nx-root .article-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:34px;box-shadow:0 4px 6px -1px rgba(0,0,0,.1)}
+#nx-root .banner-img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--border);margin-bottom:30px}
+#nx-root .page-title{color:var(--title-green);font-size:1.8rem;font-weight:700;font-family:'Titillium Web',sans-serif;line-height:1.35;margin-bottom:22px}
+#nx-root a{color:var(--link-green);text-decoration:none}
+#nx-root a:hover{text-decoration:underline}
+#nx-root .article-card p{margin-bottom:20px}
+#nx-root .article-card strong{color:var(--title-green)}
+#nx-root .section-label{font-family:'Titillium Web',sans-serif;color:var(--title-green);font-size:1.3rem;font-weight:700;margin:44px 0 20px;display:flex;align-items:center;gap:10px}
+#nx-root .section-label::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--border),transparent)}
+#nx-root .feature-card{background:var(--bg-card-sub);border:1px solid var(--border);border-radius:8px;padding:20px 24px;margin-bottom:18px}
+#nx-root .feature-card h3{color:var(--title-green);font-family:'Titillium Web',sans-serif;font-size:1.1rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+#nx-root .feature-card p,#nx-root .feature-card li{margin-bottom:6px}
+#nx-root .feature-card ul{padding-left:20px}
+#nx-root .tag{font-family:'Inter',sans-serif;font-size:.7rem;font-weight:700;padding:2px 10px;border-radius:99px;color:#fff;line-height:1.7}
+#nx-root .tag.ok{background:var(--primary)}
+#nx-root .tag.plan{background:var(--amber);color:#1e293b}
+#nx-root .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#nx-root .grid3 .feature-card{margin:0}
+#nx-root .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:12px}
+#nx-root .sg{background:var(--bg-card-sub);border:1px solid var(--border);border-top:3px solid var(--btn-accent);border-radius:8px;padding:16px;line-height:1.6}
+#nx-root .sg .n{font-family:'Titillium Web',sans-serif;font-size:1.6rem;font-weight:700;color:var(--title-green);line-height:1.1}
+#nx-root .sg b{display:block;margin:4px 0;color:var(--text-main)}
+#nx-root .sg span{font-size:.85rem;color:var(--text-sub)}
+#nx-root .highlight-card,#nx-root .status-card{background:var(--bg-card-sub);border:1px solid var(--border);border-left:4px solid var(--amber);border-radius:8px;padding:20px 24px;margin:32px 0}
+#nx-root .status-card{border-left-color:var(--link-blue)}
+#nx-root .hl-title{font-weight:700;color:var(--title-green);font-family:'Titillium Web',sans-serif;font-size:1.2rem;display:flex;gap:10px;align-items:center;margin-bottom:10px}
+#nx-root .hl-title i{color:var(--amber)}
+#nx-root .highlight-card p:last-child,#nx-root .status-card p:last-child{margin-bottom:0}
+#nx-root .signature{margin-top:30px;font-weight:700;color:var(--title-green);font-family:'Titillium Web',sans-serif;font-size:1.1rem}
+#nx-root footer{width:100%;background:var(--bg-light);border-top:1px solid var(--border);padding:50px 20px 20px;margin-top:50px;line-height:1.6}
+#nx-root .footer-grid{max-width:1250px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px}
+#nx-root .footer-brand h2{font-size:1.3rem;color:var(--primary);margin-bottom:15px;font-family:'Titillium Web',sans-serif}
+#nx-root .footer-brand p{color:var(--text-sub);font-size:.95rem;margin-bottom:15px}
+#nx-root .footer-col h3{font-size:1.1rem;color:var(--text-main);margin-bottom:15px;font-family:'Titillium Web',sans-serif}
+#nx-root .footer-col ul{list-style:none}
+#nx-root .footer-col ul li{margin-bottom:10px}
+#nx-root .footer-col ul li a{color:var(--text-sub);font-size:.95rem}
+#nx-root .footer-col ul li a:hover{color:var(--primary)}
+#nx-root .social-icons{display:flex;gap:10px;flex-wrap:wrap}
+#nx-root .social-box{display:flex;align-items:center;justify-content:center;width:38px;height:38px;background:var(--bg-card);border:1px solid var(--border);border-radius:8px;color:var(--text-main)}
+#nx-root .social-box:hover{background:var(--primary)!important;color:#fff!important;text-decoration:none}
+#nx-root .footer-bottom{max-width:1250px;margin:30px auto 0;padding-top:20px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;color:var(--text-sub);font-size:.85rem;gap:10px}
+#nx-root .mono{font-family:monospace;white-space:nowrap}
+@media (max-width:600px){#nx-root .article-card{padding:20px 16px}#nx-root .page-title{font-size:1.5rem}#nx-root .grid3,#nx-root .steps-grid{grid-template-columns:1fr}#nx-root .footer-bottom{flex-direction:column;text-align:center}}
+@container (max-width:600px){#nx-root .article-card{padding:20px 16px}#nx-root .page-title{font-size:1.5rem}#nx-root .grid3,#nx-root .steps-grid{grid-template-columns:1fr}#nx-root .footer-bottom{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<div id="nx-root">
+<div class="top-bar"><div class="top-bar-container">
+<span id="topBarHelp">Nusacoin.org membutuhkan bantuan anda!</span>
+<div class="top-bar-controls">
+<div class="lang-switch"><button class="lang-btn active" id="btnIN" onclick="switchLanguage('id')">IN</button><button class="lang-btn" id="btnEN" onclick="switchLanguage('en')">EN</button></div>
+<button class="theme-toggle-btn" onclick="toggleTheme()" aria-label="Ganti Tema" title="Ganti Tema"><i class="fa-solid fa-moon" id="themeIcon"></i></button>
+</div></div></div>
+
+<div class="container"><article class="article-card">
+<img class="banner-img" alt="NuKids" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTIwMCA0MjAiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzFlODQ0OSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBiMTYzMCIvPjwvbGluZWFyR3JhZGllbnQ+PGNsaXBQYXRoIGlkPSJjIj48cmVjdCB4PSI5MDAiIHk9IjExMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiIHJ4PSI0NCIvPjwvY2xpcFBhdGg+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjQyMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjEwMDAiIGN5PSIyMTAiIHI9IjE3MCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iLjA4Ii8+PGltYWdlIHg9IjkwMCIgeT0iMTEwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgY2xpcC1wYXRoPSJ1cmwoI2MpIiB4bGluazpocmVmPSJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQUVnQUFBQklDQVlBQUFCVjdiTkhBQUFuYWtsRVFWUjQycDI4V2F4bDJYbmY5L3ZXMnZ2TTU4NTFxMjZOM1YxczlzQW1teFRKSnNWRWJDcUtLSkgwbE1CSkVBUklFTnNJRU92Vkwza3dRTmhLREFUd281Q0h3REdRaDBTSjRlVEJja3dOZEVqSkVrVzFxSjdaemU2cTdxNjU3anljY2UrOTF2cnlzTmJlNTFSMVM3SnpDd2RWZGMrMDk3ZSs0Zi85di85YXdsL3dvNm9HUUVSQyt2OEc4TGRHczRtWmh1cnY3N3JSNE1Ia1dJLzhUTWJWbkdrb2NSb0lxaWlRM293Q1duK29nQVFRV2ZwZC9EWUVxZi81Nkk4ODhySkhmNi9McnhFeU1mUk16akR2c3A3MWRLZS9LaGZzWU53enJYODQ3UFlEOEwrSXlORW4zZDhuL2NoZlpKejZqZlA1L0Z2dExIdHhydjdYanJMcThxM3BBUjhlUEdEaTU3aWd1QkJ3T0x5Q29xQ2FQbHhRK1lSdi9BUUQ2WktCNURFRDZTY1lTT3JmYTJPYjVnc3Noa3lFekJveXNmUnNtNmUyZHJqVzIyTEQ1WGM3WW4ramNPNzFUcWZ6cng2LzEzOHJBNm1xRlJGL2NIQndhWE56ODllQS8rNURmOEpiUjNlNGZiYm5qc294cFpKbEVsZk1ZcUpuMUgvclkvY2o2ZWJyTzYzLzBwQ2VqMTRtR2tCTVkyQnR2RU1RK2JqM2lFcGNFRmw2c1JBOVdNSGo4U2hWQ0xRUXQ5bnFjM1YxTzN0aDR3cFAybldBZjNRNFBmeU5yZjdXdmZxZS8xSURxV29tSXU3NGVQeUZ0YlgrYjQrcHpyMnllN042ZTN4ZkhzNU9iZHRtMHJZNWdrRlZnWkE4SmZyQXNrY3Nic2hqQ0lCQlZZaUxaZExycGI1YkpMMGgxSzZoRXArU2hTdkpVaFFhQk5XUTdMN3NmUnFOcm9xUitQbXFTaEVxQ2wvcGhlNnEvOHp3a241NSszbytDUG4reWRua1Y5YlhCNi9XOS83bkdxaCt3WGc4ZnJIYjZmN3UzZkxrM084L2ZOZmRtaDlsQUxuWW1FK2FGVnVFMGlNeEkwcW9yeE5GeVZESkZxOFhVUFZJcU5JTkdGUWdTSWFvUjRKTFJqUEw5a3RXcVEwWEExSkQrbEtUdmo5b2VuSHlydWliemMyS0NGWHl0bXVkZGZmeWhXZXpTL25LL213Ky8rWEJZUEQ2NDBhU3g4UHFjSFQ0d2xwbjlRYzNpLzNOZjNYdkxYL3NaclpqYlBJVytaZzdzeFFHNk1jU0FxcUttaFlpZ21pRjRQSFNJcENCZXF3V3lac1VTNEdTRWVnaUdqQ1VhVUZTZHRMNnN3MHBtbWtjdGI2dWoxMkRMaVd4K0Z3TWVLRUlGUnRaei8vcXBSZnM5ZmE1dzVQNTZUYzJoNXR2TFllYkxHVnpIWS9IbisxME9qLzhZSGF3OWkvdXYrN1BmR0U3WXBzdjB5V2JhRk41UGw1U0pGMjVhb1lxdE4xTnV2NG1iU2FvQ2w0NlZQazFwdmt6T0RJQ09aazdabVg2WTBLK3lxajdaUUlHRzg1UXpaY3ljY3B6OVhjOTRyV0xCVm5PZjdMMFpKMEVUTHB5QlVwMURHM2IvOVdMTDlxbnVsc244L244NWNGZzhHWjBOZ2xTRytmOUJ3KzJybStmZitkdWNiTDV6Ky8reEI5WGM5dVdMQllkRGMycWlDcXhPRDdtUFN4V01JVTlxaFlSeGM3ZXhaejlrSzYvUlNmUGNRRUNMZWc5dzZ6L01yUDJaNUR4ZS9RZS9ETjZkbzZ1UGN0Sjd5VUtld25UaEF0SUtEQlNKbjh6U3dhUlJ5N2hrVkwzQ0RTb1gxdkRrSmdUNTFxeG5uWDlmM0xsaS9aU2UrM3c1dDd1YzAvdjdCd1FneHp6OXR0djU5YzN6LzI5d3JMNXJ4LysxQjJWVTl1UytFRmVIV2lBRUIrNjlPLzRmMDNwS0RSNVNZT2lBVkNQNHZDZHA1a012c09KUE10MFh1Q3d6TXNKczRNL3doNzlGbTMvQWRvNno4enNNRG05ejN3NndaZytQWFBLaW51TG9YdVRuditRM0Fhd2EzaHBvNFNGRjB0QUZVTFF4WFhFQzJqK0xNSXZ2bE1VZkFpZ2dSYUc0MnBxdi8vd3A2NndiRjdmUFBmMzNuNzc3Und3b3FyaW5IczV5N0wvOS9zUGYxcjltOE1iZVpiV3FJbjlvSDgrbUtST21FcElybSswTHQzeGdzVDBVTHVCUC9vQjdlTi94cUNUNFVPTHllUUkzQUhtL0Y5RE5yK0ZPWG1WY25hQ0dYNmFqajBqbjcwSzFRR1p0ZGk4anpNclRPM3pGUGwxMUxZaE9HcDNWU1NsSDExS0NFdklRaVVhemNTS0pycUFGeVo1cUNQd0N4dlhxMS9hZVQ1M3p2MWlsbVUvekVSRXkzTCtsWS9jSkx4eGVrOVFpUlZJSW03UnBRUXNqd00zalpjaklhQUVUTXFZa21CMFhjYlZuV0J5UTJoZnBNeXVVczFlbzlYZHBEL2NZbnc2WlhiOE5nTVJ1cDBCWWVYTG1QRmJjUEE5Q25lQzVIMGtBNTNQS0VNTGJSZkljQTB2MTBBOWFFQVVKSVFVWmpVdU1BUlpRQU50UUZMS1AwMU9rN1QrOFJWdm5ONlQ2MXVYd3FYUStZcmsrUTlFVmJlblpmblc5dzUvdXZYSEQyK3cwdXFLcGxiaFk2QXBHV29SMGpIVlNaMTBaQ2xaMTBWTkZkUWpHSngwQ2VOWHlRNStrMjZycE4xZVpWNEs0L0VaZWQ2bHYvbFpacjZISHY4UkdXT3kzbmxhdGlTNEdhT3d4YnozTXJaM0NXTTdZRllpdGpLQVdFUVhoUU9OSHEwTkVEWDhaVDgxQkRndFovclY4MC96N2EzbkRycXQxZ3ZaWkRiNzIwY3R2L1hSeVo1djJTeHJvRjhxbDJFWjcydG9qS0dhMHFRUnZNbnhKaWNZaTRwRkU1UVdEV1RlWVVLRlZIT3M4V2ovZWViemIxQ2UvZzd0WW8vQzk2aGNTWlpieGljM09UazVaTkFOOUZiV0VTbVp6NDZZaEEzOHhyZXdxeTloeEtOdWpGVVAxaEpzbThybThYdnJZTk9BOVJYV0Y1QjZRMmxnYUkzYjBrTHJBcUVZaFpiTjVhUFRYWGR3L3ZyV3hzei83UXlDdnpIZGs0ZnpNZjI4Z3c4cDBTWnNIeHJuMUFYc2R4NFJ4WFg2RkxaTG1JN0pSZ2UwcHllMC9CUVRITUZrbE8wQlpXZURxcitPNmEvU0RsUHlVdEcxWDZBMEErYW5mOHAwZXA5TzFzSGFuRmx4eEx5WTRvTWhoRU5VQTFWK0RiUDFLN1JYWGtDWW85VU1BVng3U0dGN2NQcVE5dWdoN1dLS1ZVY1FRNUd2VUt5Y0o2eHRrVk9Tejg0Z0tHcnlhQmdOajVTNE9ua0VvR1Z5ZG9zSk42Wjc4bEoyM3N2RHljblpiejE4YS9qVzhRUFdXejI4K2tkS2QxTTJFMUkxdmtMeUxyUFdLam82NU56OU43ZzAvNUJ6UEdRZ0l6cW13SW9qT0ppRm5GTzN5bUcydzRQQnA5amZlQWJkMktZckRpWVR5bUtmcXByU0tkK21WNzFPYVM4enRzL2c1b2RJT01PMHQ4bUh6NUlQbnNDb1I4c3hKc3NwMjJ1NDB6MjJINzdDZFU0NW44M3A2aEZXeHdRWG1KU1dvekRrZm5hTnU1ZStTcmx4bVhZMXd2aVNZTEtVekpmQlkwcmNnRFdHNDJMQ0Myc1grYzdPWjBmWi9mbnBjRktWWk1ZU05DUjRIaE52RTFwaUlDaEdQU0hyVUpEUisrZ1BlTzdnUjN5bVBXSm52V1JsYlV5Mk1vRE9SalNtZHpBN296cSt6ZG54ZXp3Yy9ZUWJaMC96N3VsWE9kejVETzEyaDNaMmlWWitBVHVhWTQ1ZVEzcWZwcjMyVGRwK1RQQmpKRnNudHhaMVk3d3JzVm1iV1Rha3ZYZURGL1oreEl2ZEU2NXV3V0Q3QWd5MmdRcWNnOUVCMDkxYkhOeDdsNSs5LzFOZXUvUlhPTno1UEMwRjhSV0lUYVUrR1lmUTVEQU5nVXdNNDJyTy9lSmttTjBhSFdycG5GZ0UzN1FUZFI5VFovZUEwVUF3T1lWa3JOMzlNNzZ5OXdwZjNuekk4TGxWdVBBaWFuS2N6d21oRlV1WUZjUUdzay9OMlN6MzJOeDdqMCs5LzJPdTNuK1BIODIrdzBmWGZwN1FBbHZjaCtsOXZDdGlIZlFGMWxpczlBaGE0TW95TG81WTV1MGhkdjhHTCs2K3dpOWV2TXo2NTc0SnZRTUNPZDYxQ1c2R0NKaXRqTjZuNWx3OWVwdUxmL283ck4vK3AvdysveFVQTDMrUmRqRkNna09OVGRpSVIrNVVWUkV4RkNGdysreFFzOE5xS21Xb2x1SlJIeVZnQkNSVWFOWmhidHQwNzcvRzE0L2Y0YVV2L3Nma1R4bmM5QWZvOUJ4K0psUm51NFJ5djRIM212ZXd3M1h5OVdleEY2L1EzcmpLNTk5L2hmVjMvZy8rNVljbHR6LzliY2dWcHZlWkZWUFFITlFUWElHR0Nrd0dLaGdSZk5iQmpjNTQ4ZUh2OG8zTFQ3TCs1YitMazd2b1pFeDVjSi9xOUFDdFJoZ1JUSGVkYlAwYStkYlh5VjQreCtkLzlKdUVELzRwMyt1c01kbDRnbFkxQnU5Ull4b0dRSmVRdGhHaERKNkRZaXIyNi8vdGYvYmRtYS93aEtaRWl5enhNU0lZZFJUNUVEUGE1U3MzZnBPdnZmQXluYy84SEZVWUUrYWJWQ2NGWWZJaDFoeVNkUjE1ZTA1bUQ2RzZoeisrUmJGM2pMS0RkTGVSZ2JMV1BtUnQ5MTN1aFdzY3RsY3dwNzlQbU8wVFZyK010blpRclVBOEtnWVRIR295NWxtSDgzZCt4QzhPYjNQbCtXdjQzZ0IvZXBQcHU3K0hQLzRaclY2YmZMaUY3ZlRSK1Q3RjNWZHhoV0RQZllaOExhUC80TTg0KzJpUEJ4ZStRR2gzeWFvWndaZ1lac3VwV3BaNzhvRDkybi96bjM0M0pGaitNWlJjZTArclErV0ZuWHMvNHBmMVg3UDVkQisvc29rL0VTaHo4bjZmMXVZVjh1RUtXYnZBdGl1eXRpWHZ0OGdIR1ZaT0tSOThnSjkxc1J0UFkxb1ROc3hEV2cvM3VIbXl6N0hlWkdBTnV2SVN0TFpBcStiQ2pTakJaTGo1bE0rZHZNcm5yN1JvWDN1QzR1Z0J4YTAvd2VvK3ZjdlhhVzljSUdzcFdkdVM5WWUwK29ieTRadFVVNkYxNVZsYTFYM0t0OTdnam4yU3lkWVZyUGlZcng3SFNKSXF0aW9PeFZRaDRJTVFPOUM2eTVTRUZnU3JnY3AweVdhblhKL2VZT3ZKaTlDcGNLZG5hR2hoZTF0a20xL0I5SjVDeU1HWE1VR3JRV2hqMndNNjU3Ym9iU3Q2OWlhelc3ZnhuYzhnNTYvejR1WkhmUFh3OThqMzdqTnFiNUtaUHJibW1WU1FvSWpKOFdTMFJudGM2aHNHNitjSllZZy8za2NudCtsdHI1TzNTblQ4UG94K0JxZHZZT2MzeVh1RzNxckEwVStaSDV4Z2Q1N2wwbm5sNm9OWHlHWlRxcnlIOFQ3MTl1bWU2MVl1eEc2aUNoNmpUVy93Q2J5NEtvaWxDdENiN1hIWkhwQ2ZlNXJRK3dKK1VpQTZJbHZkUVdrUkpnOEk4NGVFYW9KV2M0SXI4T1VVUDUwUVNtaWR1MGgzUGVDUFhtZStmMExvWHFkMTVSTC8vdWFZTDgxSEZNVTZaWGNURTF4c1hjU2tGaWEyTTUxeXhFcDdpdWtJMVhTT254elJhayt4VEFuSE53aW5OOUg1RVRvL3hKL2V3aC9lSk8vbFpPWU10MzhIelZaWTNlNXhlZjQrbmZFaFh2TFlsL0VYOVpra0E5WEpHVVVKQkJSVkpZU0FOeG0rY25UblI2eTNIYWE3aXZlQ1RtOGpuSUNjb3RNZlE3Z1AxaWNlS1BWaHhvQTFoSEtLSDAvSU43YnByRnZLdTY5UVRTcXEvbFhXcjE3a0cwUERjNmNsTSszampFVE1zM1ExZ1VBV1BMay9CRDNHejAvUTRvek1GREE3UkRDWXJCK1R1dTJoV1QrNmdwdGltQ0J1aEs4QzB1cXc2ZmJvVGZmUm9BUmpZbEhRQ0lqMUU1ekVrR2lDb0lvUFNnaXgxQVVOOFVQRUVseEp5OC9wOTRmUTZlTG5wMmgxQmh5aDg3ZGcraE9rL0FDS1hmRFRCazhRSEhpSFFhQ3FDSldqdmJaQnA1OHh2ZlVHZmxyaHQ2NXllYWZQTi9VR08zZGZaV3JhK0N6SHVBb3ZRa0RqdEVSQjNCVGNES281VWs0VFYyVUkzcU9oUW4xSjhIUFFHYWhEUkRGNGNHTjhWZUZjUnFzWTB5OE9rZUFJbWtXRXJSOS8xUFl3dFhGWWVsSWE2aVJFWWlwNGNqeDVyd2NtSjh6bmlGWVlQWVRaVzFEZVJJdTdpQnRoUW9pZGRmRGcwOS9CeCt4V0ZCaUV6dlkyVmt1S0J4L2luRU91UGNVVEs0Zjh3cDMvamY3UmJRcmJSNHpCZW8rb29XSG92SWRRZ1oramZoYjlYa042cEtaWVhicUdLbjZ2Qm93NkNCV3U5TGhKU1ZaTU1BUjhBc0JvYU82OTRZMlVSYjhabTArSnRNRnlROWRNQ2pTTlpPS2JRK1ZBd0RDQmNnK3FNVlFGSVZTRTRESHBJYzNEcFU1SDBXb0dOdEMvdkVPWVRhajJIdURiUGZLTDUzbWhmWXVYYnZ3bWRuek10TFVTVzRQRUhtaE55QWVQYW9rbVExZ05HRHhHZlVUL1NpVHpORVRDVGdLb3cvZ0NDWTZ5VW55VmpDR1I3dzdZaHRlSy80LzJBTUdra1dsTTRvbjQxZ1poS3FwK2llY05nQWRKcStaTGdxL2lDa2QvUi9EeHdwWlp5S0NvZHdUeCtPQUlSVUhXeWVtZjM2UThtekovY0lCc1hxQjNhWnV2VEg3RTh4OStEeTNuekRzcldGY3NtTUVRb2dlRkFvSkRnNCtZU1Iyb2k5K1oyTVJBdWtZQ0lZVmZKdER0V3NSS0pCd0pjZkVUQnRKSGNuSDhPMXRPU2N0MGQwZ3ZXSkFFSVY1WUF5ZzlxZzZwbTl2VWpzU1hoMmJ5RVFoTENEME5CcDNpcDFOYTZ3TmFreG5GMFFsWnUwVjIvZ0xyb3dsZisraTNPT2x0Yy9QYUw1SmxBZEZ5Y1ptK0JEOEhMVkVKcUxxVVN2MFNTYi9jUHlob2lYZHpRZ2gwT29MTklzK2V2S05tdkZGOVpNNFQyVkZwNk1vVWk4MVRZWW12dEpHOXE0NlRrV3lLOVRsR0hhSXVocEVtMXc3Smk1SzNnWThyRlFUeElZWnJDSVRaak42NUZmSkJqK25EL1lobXIxM2x5dnFVcjN6NGYzSCszcXVNMit2Si9qNkZqMHM1cUdwdVRrTklIdUhqZ29VUU1WVDZUaE1jNGd2SzBqT2RwbndqMm9SdjBCQUhFeW1NNmlvZXkzeURvdE1iNm9TWGh1Z2FQSXBCTlNEVkdmZ3k1aXMzUjZvcEdqd2hlRUtJOENEZ213cEk4TkVnSVFrV2dzYUxKK2F6NEJ4R0F2M3RGV3llTWJtM2gybGJzbWMreGJQeUlTKzkvOC9wSDk5bDJscU40UnVLNkRsdWhuclhURkZqSWxaTStzNUl3L3JHazlXWFNDZ1FWYVl6cFNyanhEVWFLVHdLS1phR0Q4VFAxSmpJbFliOERvQnFURlErY2JiUk9XTGlpd3M2SS9oeDRvWFR3M3Z3bWxhdjloU2ZWamlnd2FYODVDRzQyRWJNQzJ4dTZXMnQ0YWNsczkxanBOK2wvL1JsWHBpOHhoZmUrajlSVjFLMGV6SC91UUx4TThRWHFiQkk4MTBMdkp1bUwwbzBnaXRSWDVCM0xOMWVpeENFNEVNejlva1AwemhIOHp1RXJDYXNaU2tQTmVPVWxNQ1Vtbm9OVFE0U2RhQUY0Z2NwRk5QdlUvSlRhc2lnNlNsdHVHb0pjYVJVMDU2aEtNbDZsdjZGVlViM0RyQld5WGZPc2I1N3hJdTNmOGk5dDU5aTk5eDF5cXdYSzZhelNKZ2pNbmlrTEFmQ2dob25nQnBNQ0JoZmdKdGpqTkJiYjVGM0RNNHZQQytveDRpa08xQWtwUHNWSll0NVJ4cUtsVWZJNzNnenFndTgwY3pJZkV4eW9vSUdyVWUwTkNHcmpZUWh1WHlxZEJyaVlrUkVpaGhCWGZUSzFscUg5bXpBZFArTWZtNXBmL29LTzVQYnZQVGUvODNyazYvQkRtRGFpQ3RTS0NrK0xVSTB1RFNoUWJPc3liUFNyTTRtL2s5VFVNWEZOUGhtelB3b0YyWWVVV044UWpjU3RLYmFFZzRJbXNwcjhveVVGTFVwNmJIRVM2cHFvaDRqaWpFVkpxc3dFa05ORXhSUTcxSStDdUE4Zy9NcjJFNkw2ZTRKTGhNR3orM3daT2VJejczNzIvUkdoOUJxWTRJSGJBeXhsUG0weG1yTlFpYk1oaTZxblFaQ0dRaGVIMnZnWlRHdVdwcjFpMFFpUDYxeW5ibDFxWi9TQlczZkRCRkRVNjAwZUlMNmFKUVFVSHdFYlhnZ1loTlJEMXBSVHVjVXB6TkNWU0JTcGZjbXJCTFNTbFlPRXp6RG5SVlVZZkxnQkxQV1lYaDlrNHQyUkhjMlNseFJpSUlJWXpHNFIzR1gxaUVlbWxGbVJOaEZ6R0VtM3ZpeTFxR0dlYjVKRGdtVEttUzFJUjV2MDViVUxRdDNGQnFFV3NOekNRSEJKKyt1WWZ0Q2hpSkdLYWVlMldTSUs1UjJaMHgvUFVOd2FLanhlZ0txQkh6bHlkbzVnM05EUmcvT21CeU02RjVzTTN4NkRaTXBPcDFIYlpKdG9VWmlIN1k4cGRBb3dKSlk5NXRjR05RM0ZhNFpaNFhZSmNRb2tVK01vd1lvcW41eXc2OGFaKzFtT1VtbnFpV3A5OUhnbWtFaDFEREJZQWhvVlZETVYyaXZuYU9ibFl3UFdvUkp4c3JxQ0Z0TllsRTBwaGx2cTBLWU96cnJYZHk4WW5vMEllOFlocGU3VkdjVk9wc0JmY1MwVVJFVW41akFHcGJVR1ZaVE9sQVFqNGlqS0R5VHN3cnZvd1l3NktMTmVsd1FXT1BGck1ZQmovTFF1akJPN1VXaGRxc2FYOFJtVnZEUm5RTUx6VVdOTFNSRVFZRzBNT0dNZHVzVXZ6SmtNbDFqVmhoNldZRnFsVVJRRVdCSUdxR0h5dEhmNmhCY3hlakJHU3NYaDJTOUZpS2VVRllZMDR1SldYMERVWmJuOGRMY2FFd0ZFbUpiVVV5VlloYUhpVWJTdW9nK0lwdFpsczRZRGRHQ0lYV3ZtbkJSV0pyNEpMSXRsdXpVb1FzdTVabGtJR0xpVGdVK0pjeG9TMk9xeUFrZEg5RmhuOEhRTVIzMUtYdy84dkxCTmNsQTFVTXlBZ0tEclM1WksyZThQOFgwREdiTklHRVNFejBtSW5LZmdLbldIcDR3bUtaRWttQmFacFJ1VHhBamhLRHBhVzJ3ajZTSE50MkZZQnB2a1pUdDY3R3hTTklBTHF3TUtZNURoV3BNc3FGdVJtdTVYYnBHUVRGMUNWYUhXR0cwcjV4K3VFczN2MC9lRWNiSEhhclNZbHVhT0ozUTBDeGlGRitVaUZXR096MUM2Umc5bUZNZW5WSzVOdHJaUWF4RmcydndXbDA4VEtxb3RkY1lTUnhYZ0hiSGtMZG8wSFBUTFFySkJvdENoU2ltYmhDV3B2Qk44V3VZeGFXV0U2MGkzUkE4QkZtc1VscEJVMHRMRW1tbVBxQytJc3NjazVPUzIyK2NNYmwvbjVYMVExUTdqRTg2aEJCaUFxNXZ0TWJ6R3ZBdUlMa3d1RERBbHpCNjJNSzNuNkM5ZVE3TEtINm5rWVRhVXp2VENDenF4VTlkdlErNGlrWjhxdXFYY2svQXAwY05GU0pDVWxtMEhvSGtEVXJ3TVg4czhrcjk4S2d2VTA4VnZjeWlXRUp5dFpEaVhwdTJKYmdDb3hWR1BJY1BDbTY5ZG9JL3ZjdnFlVTlWRFJnZkdVem1FY3NTVmVGVFBsSzBDclFIR1N1WE9yVE9YYVk5Yk5FMU45REpBYUpaMHRxRUJZTWxTM3BFMVpnSFEwQ2RKNVNhaWxsb1NJY0Y0YllnSXVxSmUxWW5wd1VmUktNRmt0U1llODhTa0lwQU1WYXhCQXlETG1RNTlmZzZqWFJKWFhLb1Nrd09hb1dINzQ4WnJCaXVmaVdqZCs1SkpydWJ0STV2MFY1cjQwc2grTFFva3VCRFVOVEZISkoxOWdqRlE4S3NSQ1JMbWgvZkRCNTBJVlpFMVVldFFZcjdvSW9MdWtqTUVpWEhJYlZDVWJnaUxFdXZzenFNYW9xNkpzcGlUNU9Nc01SUk42UllhZ2dGbHd4Umw5WWxzVU5pSU5VNWdwcklOSFlzWTlmbHpydHpocXYzV0greGkxdmRZclMvUnBidkk5MGVwbHk2NmFXNWNBZ2dGQW5qV0xBMkxoYXkrSDVoZ2FTUkNFVUlVZXRZZHpnaE5FWXlhVjlFM1hWS0dqa0ZCUkVsYTlyUklFbjl1VFJCMDhXb2pGcUhtSkN5TkRydjlLR3lSSk9rbGtSc29zeXFFaFdMclNvMHROaTcrZ1VPaTVMZWE2L1Q2OXhrK0d5UDA5a1dwL3RuckYyY1kyMGJIMnFQbFVlbW5TRmtpSmdveEV6NHEyRkJHLytKbmlkaU1ZQVB1bWdmZ2lZd2FacXdrVVp6dmF5SmpVeVplVnhQYnBKbXp3Qm1TY2k5K0hFUXlzZ29FaGFJZTFsWUtvdHlHNU40UlFnT213bWQ0RGdiWHVETkwvMU4zdmRYMlgzbEREMjZ5MkRiNGZPclRBOGpBMml0VFNEeVVaWXZxdlFyVkt1SWp1dTJodEFrZU5OWVZCS1h0YVFrdGt1SlNoL2RLL0pKMDJXejdNT3huUWlOUlUzS0t4YWlJajdkclBwNUZCYzBFNEVZZnFMTGxFamtmY0p5NzJZdGJVbzZ4WVNITzgveDF1ZCtsYnVUUHFPZjNNRlV1d3d1dEpuTkwxQ2NLV0pLMUJpQ3V0UWhwZWEySnVKbDhibkwxOXFnYW9rY1R3Z0w5L01ldkZmVVJJK3Z2VC9VWkdFeWsyK3NvUmh0eW1MOVFocktJc3JTNnRHc0xxWUtpZUtVcEFXc0tjT2FmSXZzWW9JTllURkI4RTRwbmRBS2pudys0NFBuZnBtM24vb0c5MjhiSnUvZXBadmZwYlY5anRGb1FERXBzRzJmeUlKRXlCTVFXWkJqcGxGbm1qU1JTSzFENHBwRVl1WENLOFpBRlpUcFZQQXU0cndRRmlObjFLQTF0Yk1rSGM1Q1FzaTEwSzdlU0tLaTJFU1pPbzJVZUh5VFIwS0pVUTlpVWtmdWwvUitzZ0J0SkxqZ1lxN0tqRVl4cHhQeXFxRElCN3p4M0xmcHpVN292L21IMkpVOVZwN3NjRFE1eitpc1pEMC9KbXNONDFTVWlJQzFWb3lIVkFURU5LS3Z4YVlPMCtTbTRBUEJDMkp5OGl6SHVSbFZHWWVDZ2piNUtTU0ROTVNoUm9PYnB0bEsyZDNqbTVGSlVIQ3BsTWNLcURIK1E0ei95RkpvUTlJTGFjSVozQUlzT285NGhXQWp0ZHFORStJQTlDYUhuQXd1OE5yejMrRWRubUwzajQ4bzkrK3djdEVUNUJ6am95N0dUREUyaTRhUlJaYjgyQjR5cFpILzF2TTlIMEJkd21PbWhjMXorajFpUCtjanlxKzdBSkxjcGZaNG4yTEF4SFpoaWVpb044TXRid0FKU3ZCTGdFdGRVbzZHTkpQU0pTSlBJTkVZZUhCbEFwZkdnbW1SWldCTUlDU0EycG1lOHZEQzgvejQrYi9HUi90RGp0ODRJZmUzR1Z6c1ViaUxUQThEdHUweFJsQXZpMTAvaitmdlpWbG15c3EraUVJVFk2Tm5xMEtlUTI0ZmtabzNocEVhMk5hZkZiUW16UFRSTEo3RUJ6V1pGQjFsc2IyQVVDV1BDUTF1aVBrby9qRW1zY0tWSjVTSkdKUFUrVktyWndPVnpjamNGSEVsSHo3NVpWNS83ai9rNEJaTTN0bWwyOStuczlYbGRIU2UrZkVNWXdMR1NwT1VGd3ZLa2thYmhvTUtUbkd6V0xyRjBPd0NrcVVOZklGQWtFYXVzYkNDU3VUTk5XQTZDU3MwRTdHR2Y0NVpKOVNFRXZYWXBnSmZwQkZ3ZEdkVGo2Y1RpQlFUdzdLY3U5aG5pY1pwSmhFbHE5WUYyZU5NUm50eVNqQVo3M3p1Vzd5MTlpSUhiM3ZjclZ2MHRzNW9yVzF5dWplZ0dwWHhLdE1lRWttTlpSeUIxOXJuNkMySTRHWUJYeTVDbzA2K0N5OUxmV0l6UmE1N1VrMENWaVV6QnJPU2Q3QmlHckcxMUZONVhVQWdrN3IwNEJQZDBVeFFseGhIQ2FrMWlQWFFsUjVYQkNSaEtXTXRLb1o1RWFncVRkMCtzWXNUUTJzK1lkcFo0NDlmL0p1OEY2NXgvT1lFUFR0Zzlmd0UwNy9FNmE1bGVsSVFLaVc0Qk9SRWxuQmF6Q25lS2VVb1VNM3FyWnpSZk1ZRW5GZm1aUXhUbTdhSm1xVVdxdllSSHdKV1lDWHZZamJhZlRKcjhUVkZLWThOZ1FSQ1l0K0NXOXBGRTlLczNDellBREVCRlVjMTlaU1RORTNRbXVtMTVPMmNWcy9nZkF6WnVoMnBzZ3dJdEtvcEQ4OC95NCtmL1ZYZTMxdm4rRTkyVVgvTTZrV0hzK2VabmhxS1VjbDhEUE54b0pxRG55c3VDUktLU1dCK0VxaW1BZldLNURtMFcybFRqaWZMb1BSS1VZVkhKdE0xRHgyOVUvQ2laRFpucXowZ085OGI2b1A1U0tvUWFCbWJRazBXRkdxSU1lUXgrRGxRQll5RnFvUnE1ckF0RUJNNzQxQXB4ZHhUelpKU1JBUk1obFZCcFkxcEs4TTFwZE5OY0NJc0poRGVHTVJWdE1vSlA3ditkYm9QNzlGNi8vK2hkZTZBdGM4S2c0dm5HZDlkb1N4T2FYVWNmZ3BPNmoydGFiWWU2ajJxU2JyY0htTG1VNFJaRkdHSnNySmlNQms0RDdsUi9QTDIwZlE1VlFqa3huS3VOMUR6OU5xMnRNVlNCaDg5SjlTejZqaHpDc0VUakZDYUZ2TzV3THdrNzhUK2JUN3lsQk5QT1hZVVk4OThGSENGSVpTUlJqVzlWY2g3bUY2UGtLMVNGVGxHQTUxK05MNFBLZXBEd0NzNE1aaHlpc1B3NWd2ZjVJM05MM0g2MXBUNTNwVEI1aW1kMVJ4WDVHancyTnlnUG81d2d0Zm9NUXJxQ29LcnlGYTJ5SHFyNER4R0FzYTJVSVZ1RDdKV1pCVHJiZXoxREtTZTJWZkJrWXZsVTJ2YllwN29iNDJHclE2VnIyQnA3Tkc0bkhxQ3NZenpWWTVuYmFxemtsWUhKSWR5N0tqbTRFcURtME5WeHM3ZDVCbnRqUzFzZTRpZmx0ak5KekRkTGFhSFk2WWo4TjQydEZoc0NkSXVJaEc4WkhRbUoweldkM2o5aGUvd05rOXk5dW9SNFd6RTRIeEZuanVLMDRoajhyYVE1WUkxVVEwcnhQMngrZFlsT3VldlVaek1DT1VwcmJVQlZkbGhlbHFoMXFCWmxqYmZwZDM2VFgyS0hsa0V4MHFydzVQOXJaRlp5YnUvL3VrTFYybEo1bFEvZnVTQmVJOFJHSFUydUZOdE10cWRJODdSMmNneHhqTS9yV0kxeXpKc25tT3lEcTNCQm1JN2xFY25tUDZBOXFVdm9GVkFKdzhJclRZVDE2RkdIVm8zMTNYYmtFUk0zZWtaRHk0OHd4OCsrMWY1NEg2SGc5Zk9NT0pZdVdUajl4N1BLYVBTTHM3SFdoMU1kMGhyZllmVzhCemw0U216dmJ1ME5nWms2enVNRHlzbWh4Tm1yc1VzNzhlUXJqdUFKY0xDQjZFdG1YdDI1d3FyZWZ2WGpRSDcyYzJMdWpOY1pWS1ZxUk5lRkQwWGxFd3JwdjAxM3V0ZTUrQ2VwOXlkMFZ2djBOL084Zk9TNG1SR09hdGlFcGNjVjNpbTkvWnhHRlkrOTFVSUdkUDc3OVByajJsZEhITGMzYURDSUJwcVR1Q1JSMlZ5ckNzUVgvSEIxUy94QjllK3pVZHZ6emw1NXhRejdMSDJSSWVzYjVoUFlUNVJ2RE5Sb21QYitNb3p2WGVYMGIzYmRNK3YwYnR5bmZrMEo0eFB5VHB3NUFjY1oydUV6Q0xlTmNQbkdqSk1xb0tML1ZWZTJMeW9CcXpwZDd2LzVGcldQM2htYzhkT1hLSE5qQ3lSWkhWZXFQSU9IKzI4eVAzWkNtY2ZUU2dPSy9yckhUYWVhcE4xSEZwTWNPTlR5dE45cXNrUitmWW1xeS8rUEdKWE9QekpEeG5kL1lpczFhSG9EOWxidlJ4eFczRFJrL3lpWWE1MUFFV1cweTdPY01ieTZuUGY1STMxbjJQL3pSR2puNTRTdWtNMnJtK3cvdVFxcmJWMUt1MVFUaXJLNHhObUp5ZDRtN1B5N0tjWmZ1cHp6STREUnpmdmtXZU90UXRkZGpldWNweHZMSFNVait6b1ZpYmxYSi9aM0xIWDdPQ2czKzMvazB4RTlseFovdU52WEhuK2YzaDMvMEU0bUkyenpOaUlqQVdRREZPVklJN0RjMC94M3NVdnNYWDcrMHpMRS9yUHJiSzEzYVgxekVXOHM1SERsaGEydjQ1cHIxT054OHp1L2ltbkQrOWd2V05TS0RjNlY3bmZ2NExGWWJ6SFk5UHV3RVhEV1pOeEFVdDdQbVhhR3ZES0YvOGpydnpKSHRrZmZRVEhHVnVmWG1kbHZVdG5vMGVnZ3dhSkpGdXJnMjBQQ1pWai91QStoMisreDJoYU1UenZtV2NkM3Izd0VxUFdHcDF5aGsrblJ3Z0dEVEJYejVNcm0vN2xxOCtaTnZZZmk4aWVWVlVwVmJOTG5lRi9QWnBQL1UrUEg5ak0ySVdPUEJGTEpqaXFWcHVUNFRiRDNic01idDJubUFhbVZVNDV6MEJiaEpDaklhYzRMVG43NkI2ak96ZVlsNmQwVm51czdCM3g3dWdjdjNQNWIzQXd1RWpienhFTlVhdE1ITW1JTHAzdm9ZRWdOdEswdnVKc2VKNXBiNFhoM1EvbzN0eGpNblpNWnNwOFhLUStVUWhPS1NlTzhmMWR6dTdlWm5LeWl6T0c0V3hNZVZEd0IvMnY4WWZidjRUYW5MYWY0WTF0OW91SkNENEV2blhsZWY5TE84OWtwZXAvLyt2LzRCL2NzdC85N25lem43M3p6dDN0cmEzMmxhM3pYNzl4K01EZG5od2JLL0VVRmErK1ViMGJkWngyTmpudGJkSWRIWEx1K0Q3aFlNTHVqVk5HdTZmTWprNlpIeHh4OU1GOWptN2VSZHlVamJXTXRURGh3L0VhLzNMdDIvejA0a3QwS0RBKzdnNWt5WHZrTVgwa2dCZUpnMHBmc2I5MmxYRnZqZDdvZ05Yamg4amVLUS9mUDJHOGUweHhlTVQ4OEpDVDJ3ODQrTmt0d3ZpUWxZRndybDh4UC9QODBQMGMzN3Z5MTVsMDEybUhhZXpZUmNqRkVOUXo5aVV2YkZ4dy8rV0xYODg3UWY3SG43Mzc3dis2dmIwdDlydmYvUzdiMjl2Ky9ZY1BYN3ZZWC9sYjV3ZnJnN2NPN3ZpamNtNnNHSXhKeWlzUmpBYXk0TmhmdmNMaDJpVjZGUFNuWTRyakdkVkpRY2ZOeUtzcHRxelFFa0lsYUo3eHpteUhmN0grVjNqanlyK0hOUUhyQ29LWUphSjhpZTlQdS85MDZiZ2JoYmpkVW1GMzR3a09OcStTWjRHOG5ETTdkSVR4bkU0NXB4Mm1aTlVjblFRb0RiYlRaci9xOGYzczUvbTlhMytkbzlVZGVtNGM1MjNHa292QmUyVlNsVnpvRGYzZitjelhzeXZ0NGVIN3U3di94Yk5QUFRYKzVLTXB1dDBmdm5wNForMS9ldk9IZm44K3RiMHNyeFcrYVk5NVRHeXpmRURmVFhqbTRaOXg5YzRiREU0ZnNObWQwOHVqU21tcUxYYmRHdmN2UE10YjIxOWt2MytKanBUa2JrNHcrU1BVaWtsR0NUVmJtakJKdlJHbm1ibWtqWER6dkUvdVpsdzcvQm1YN3IzRHVaUGJYRERIckhRcmpCRm16ckJYRGpqWXVzWjdXeS95d2VxbmtVNkhUalhGSzRpWVNNWUhaZUlydGpwOS8zZGYvSWI5d3NibGsvbHM5dWpSRkk4ZmJqSWFIYjdRN2E3KzRDZUhkemIvNTdkKzZPL1BSbmFRdFNLd1NpWTE2Z2tZcXF4RE1FS25tdEV0Um5TcUNUWlZoakpyTTI2dE1NMEhZQXg1S0dMVkVJbHFzeVI1cVp2amhldzRHZWV4WXptMGFhSWpPZUZNRzI4enJGWjBxZ245WWt6YnpWRlZuRzB4eXZ0TThpSGV0dWlJbytYTHlDWm9PdGdpbGZSTHZWWC9kejc3c3YzaTFwWEQyWFQyamVGdytQSERUVDd4ZUp4dTkzZmZPZHM5OTcrLzgyUDM1c21EVEVPZ0hia0VWQlFKRGdFcTI4TGJQTzREWFRwOFJZZzltZzJPekZjUjg0Z0JMRVlYZWdCWlZpcnJFbUZuek5MOFhOUHBDSkVBTlRpTUJyekpLVzBXeWJpYUhBM0o4Q1pxQTNKZllrTUVzMm9zQnFFTUZTcncyZldMN2o5LzVxdlpaMWJQNzA5bXM3LzRlSnlQSGJBMEhuOWhyZC8vN1lOcWV1NjNiNzVlZmYvZSszTHpkTS8yODdiMDI2MUlJV2pDRXFwNE1WR3ZvelZmUTdOSHc0dE5FNmFsYzhycURTRkxVdlZhVWljTnRicVFiejF5Z3BXSnFkd21nWUlDYWkySWFhVEJ0aFpvWWxCckNTSk15b0t4Sy9UcDFXMy9IMXg2V24vbHFjL25XMWwzLzJReStaWDF3Yi9GQVV1UGg5dnRnNE5MVjlJUlhhK2MzT01QN3J6TDIzdDMzWjNKQ2ZQZ3NwYXhaTVppamNXSVlGV3g5ZXpRcEJWUEpMNEVmZlM4TWlNTFhWS2pja3ZxVnlJMldialZ4eTg0U04xSFNWTDUwd2hHMDlDSktpZ3VlS3JnNkVydUxnM1hlSDc3Y3ZiMXE4L3k1WlZMQVAvb3p1SGhiMXpkK25jNG91dlBQZVN0M1g1eFZoVy9kcU02dmZ6Ni9sM2VmbkNIMDJKQzZTcm13Vk1HajAvaVRuM3NxS3hIOVZtTGMwQjArWVFrRlpyUmJrMlZ5T0k4SUpHUG40SzNPUDFGbWtHZ0NPVEdrSnVNbHJWMGJNNXFxOHR6RjYveCthM0xmS3ExZXJlYnQzK2pLSXIvLzRlOC9lWEhCSTdNU1ZIOC9mZEcrNFAzRHgvb3ZkbVo3TTlIbkJSVFN1OGZPNHROR3MzUjRqZXlPRXBIRmtNQ1hSSlhTbk93d1VLdnRIenkyeEo1R2duNUZLd3RtN09hZDludUR0bnBydWl6R3hmazA2dm54cXV0OWo4Y2RvZi96c2NFL24vZW1JMFZEMXVaTlFBQUFBQkpSVTVFcmtKZ2dnPT0iLz48dGV4dCB4PSI3MCIgeT0iMjA1IiBmb250LXNpemU9IjExMCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIj5OdUtpZHM8L3RleHQ+PHRleHQgeD0iNzQiIHk9IjI3NSIgZm9udC1zaXplPSIzOCIgZmlsbD0iI2QxZmFlNSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIj5Eb21wZXQgc2Vrb2xhaCBiZXJiYXNpcyBMaWdodG5pbmc8L3RleHQ+PC9zdmc+">
+
+<h1 id="artTitle" class="page-title">🎒 Alur Ekosistem NuKids: Satu Dompet Digital untuk Seluruh Kegiatan Murid di Sekolah</h1>
+
+<p id="p1">Halo keluarga Nusacoin,</p>
+<p id="p2"><strong>NuKids</strong> adalah dompet sekolah berbasis Lightning untuk murid, sekolah, dan kantin. Idenya sederhana: satu dompet digital yang menemani murid dari belajar dan bermain, hadir di gerbang, sampai jajan di kantin, dengan seluruh pergerakannya terpantau penuh oleh sekolah.</p>
+<p id="p3">Artikel ini menjabarkan alur ekosistemnya, siapa saja yang terlibat, apa yang sudah berjalan, dan apa yang masih dalam rencana.</p>
+
+<div class="section-label"><i class="fa-solid fa-diagram-project"></i> <span id="s1">Tiga pelaku dalam ekosistem</span></div>
+<div class="feature-card">
+<h3><i class="fa-solid fa-mobile-screen"></i> <span id="a1t">Murid: Aplikasi NuKids di HP Android</span> <span class="tag ok" id="t1">BERJALAN</span></h3>
+<ul>
+<li id="a1a">Dompet nusan (Lightning): saldo, riwayat, dan notifikasi terima.</li>
+<li id="a1b">Klaim dan misi: poin game dan hadiah misi menjadi nusan, maksimal 300 per hari.</li>
+<li id="a1c">Kirim dan terima antar murid, maksimal 100 ribu per hari.</li>
+<li id="a1d">Terima lewat invoice dan Kode Bayar Statis (BOLT12).</li>
+</ul>
+<p style="margin-top:12px" id="a1e">Di dalam aplikasi ada <strong>Misi Belajar</strong> (kuis dan tantangan: jawab benar, dapat nusan) dan <strong>Nusan Catcher</strong>, game hiburan di sela belajar.</p>
+</div>
+<div class="feature-card">
+<h3><i class="fa-solid fa-desktop"></i> <span id="a2t">Sekolah: Dashboard LNSchool di komputer</span> <span class="tag plan" id="t2">RENCANA</span></h3>
+<ul>
+<li id="a2a">Menerbitkan kode aktivasi dan mendaftarkan murid baru.</li>
+<li id="a2b">Gerbang ke ELNUX: membayar invoice dari dompet murid.</li>
+<li id="a2c">Memonitor absensi lewat tap kartu ID di gerbang sekolah.</li>
+<li id="a2d">Memonitor saldo dan transaksi semua murid dalam satu layar.</li>
+</ul>
+</div>
+<div class="feature-card">
+<h3><i class="fa-solid fa-utensils"></i> <span id="a3t">Kantin: Toko dengan kartu ID siswa (tap)</span> <span class="tag plan" id="t3">RENCANA</span></h3>
+<ul>
+<li id="a3a">Murid memilih makanan dan minuman di kantin.</li>
+<li id="a3b">Tap kartu ID, saldo dompet terpotong otomatis.</li>
+<li id="a3c">Kantin menerima nusan tanpa uang tunai.</li>
+<li id="a3d">Struk dan riwayat belanja tercatat di dompet murid.</li>
+</ul>
+</div>
+<div class="feature-card">
+<h3><i class="fa-solid fa-people-roof"></i> <span id="a4t">Orang tua: uang saku instan</span> <span class="tag plan" id="t4">RENCANA</span></h3>
+<p id="a4a">Orang tua mengirim nusan lewat Lightning (aplikasi ELNUX) langsung ke dompet anak.</p>
+</div>
+
+<div class="section-label"><i class="fa-solid fa-list-ol"></i> <span id="s2">Alur dalam 6 langkah</span></div>
+<div class="steps-grid">
+<div class="sg"><div class="n">1</div><b id="l1">Belajar</b><span id="l1d">Murid menyelesaikan misi belajar dan menjawab kuis.</span></div>
+<div class="sg"><div class="n">2</div><b id="l2">Dapat hadiah</b><span id="l2d">Hadiah nusan masuk ke dompet di HP.</span></div>
+<div class="sg"><div class="n">3</div><b id="l3">Hadir</b><span id="l3d">Tap kartu ID di gerbang, absensi tercatat.</span></div>
+<div class="sg"><div class="n">4</div><b id="l4">Belanja</b><span id="l4d">Tap kartu ID di kantin, saldo terpotong.</span></div>
+<div class="sg"><div class="n">5</div><b id="l5">Uang saku</b><span id="l5d">Orang tua mengirim nusan via Lightning.</span></div>
+<div class="sg"><div class="n">6</div><b id="l6">Pantau</b><span id="l6d">Sekolah memantau absensi, saldo, dan transaksi.</span></div>
+</div>
+<p id="p4">Alurnya melingkar: nusan yang didapat dari belajar atau dikirim orang tua dipakai untuk jajan, kantin merekap penjualan, dan sekolah melihat semuanya dari satu dashboard.</p>
+
+<div class="section-label"><i class="fa-solid fa-shield-halved"></i> <span id="s3">Keamanan dan kontrol</span></div>
+<div class="highlight-card">
+<div class="hl-title"><i class="fa-solid fa-lock"></i> <span id="h1">Batas yang dijaga sistem</span></div>
+<ul style="padding-left:20px">
+<li id="h2">Kirim maksimal 100 ribu nusan per hari per murid.</li>
+<li id="h3">Gerbang maksimal 10 ribu per eksekusi.</li>
+<li id="h4">Klaim maksimal 300 per hari.</li>
+<li id="h5">Adminkey terenkripsi di server.</li>
+<li id="h6">Operator memegang kendali.</li>
+</ul>
+</div>
+
+<div class="section-label"><i class="fa-solid fa-users"></i> <span id="s4">Untuk siapa</span></div>
+<div class="grid3">
+<div class="feature-card"><h3 id="u1t">Murid</h3><p id="u1">Dompet dan belanja.</p></div>
+<div class="feature-card"><h3 id="u2t">Sekolah</h3><p id="u2">Absensi dan pantauan.</p></div>
+<div class="feature-card"><h3 id="u3t">Kantin</h3><p id="u3">Terima nusan tanpa tunai.</p></div>
+</div>
+<div class="feature-card" style="margin-top:18px"><h3 id="u4t">Orang tua</h3><p id="u4">Kirim uang saku instan.</p></div>
+
+<div class="status-card">
+<p><strong id="stl">Status saat ini:</strong> <span id="stt">aplikasi murid sudah berjalan. Dashboard sekolah, kartu ID di gerbang dan kantin, serta kiriman uang saku orang tua masih bertanda rencana dan sedang dalam tahap pengembangan.</span></p>
+</div>
+
+<p id="thanks">Terima kasih sudah mengikuti perkembangan NuKids. Kami berharap dompet ini kelak membantu sekolah mengajarkan anak-anak mengelola uang saku dengan aman dan transparan. 🙏</p>
+<p class="signature">— <span id="sign">Nusanian</span> ⚡</p>
+</article></div>
+
+<footer>
+<div class="footer-grid">
+<div class="footer-brand"><h2>Nusacoin Network</h2>
+<p id="footerDesc">Blockchain milik rakyat dengan prinsip crypto yang adil. Terdesentralisasi, aman, dan dapat diakses semua orang.</p>
+<div class="social-icons">
+<a href="https://x.com/Nusacoin_chain" target="_blank" class="social-box" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+<a href="https://discord.gg/NcKKZFBzJ" target="_blank" class="social-box" aria-label="Discord"><i class="fab fa-discord"></i></a>
+<a href="https://telegram.me/NusacoinX11" target="_blank" class="social-box" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+<a href="https://www.reddit.com/r/Nusacoin" target="_blank" class="social-box" aria-label="Reddit"><i class="fab fa-reddit-alien"></i></a>
+<a href="https://github.com/TaobotX11/nusacoin" target="_blank" class="social-box" aria-label="GitHub"><i class="fab fa-github"></i></a>
+</div></div>
+<div class="footer-col"><h3 id="footerQuickTitle">Tautan Cepat</h3><ul>
+<li><a href="https://explorer.nusacoin.org" target="_blank">Explorer</a></li>
+<li><a href="https://dompet.nusacoin.org" target="_blank">Nusacoin Web Wallet</a></li>
+<li><a href="https://github.com/TaobotX11/nusacoin" target="_blank">Nusacoin Core</a></li>
+<li><a href="https://green.nusacoin.org" target="_blank">Nusacoin Green Wallet</a></li>
+<li><a href="https://www.nusachain.org/p/visi-misi.html" target="_blank">Roadmap</a></li></ul></div>
+<div class="footer-col"><h3 id="footerResTitle">Sumber Daya</h3><ul>
+<li><a href="https://paper.nusacoin.org" target="_blank">Paper Wallet</a></li>
+<li><a href="https://pool.nusacoin.org" target="_blank">Mining Pool</a></li>
+<li><a href="https://ijol.nusacoin.org" target="_blank">Ijol Nusacoin (P2P)</a></li>
+<li><a href="https://t.me/rdnmesin_bot" target="_blank">Nusacard RDN Bot</a></li>
+<li><a href="https://www.nusachain.org/p/kosa-kata.html" target="_blank" id="menuGlossary">Kosa Kata</a></li></ul></div>
+<div class="footer-col"><h3 id="footerDocsTitle">Dokumen &amp; Keamanan</h3><ul>
+<li><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/nusacoin-org/nusacoin.org/main/Pages/Whitepaper_Nusacoin_in.pdf" target="_blank">Whitepaper IN</a></li>
+<li><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/nusacoin-org/nusacoin.org/main/Pages/Whitepaper_Nusacoin_en.pdf" target="_blank">Whitepaper EN</a></li>
+<li><a href="https://www.nusachain.org/p/amankan-wallet-anda.html" target="_blank" id="menuSecure">Amankan Wallet</a></li>
+<li><a href="https://www.nusachain.org/p/lindungi-privasi-anda.html" target="_blank" id="menuPrivacy">Lindungi Privasi</a></li>
+<li><a href="http://www.nusacoin.org/p/faq.html" target="_blank">FAQ</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span id="footerCopyright">&copy; 2026 Nusacoin Project. Dibangun untuk desentralisasi.</span><span class="mono"> &middot; NUX / X11</span></div>
+</footer>
+</div>
+
+<script>
+const translations={
+id:{topBarHelp:"Nusacoin.org membutuhkan bantuan anda!"},
+en:{topBarHelp:"Nusacoin.org needs your help!",
+artTitle:"🎒 NuKids Ecosystem Flow: One Digital Wallet for Every Student Activity at School",
+p1:"Hello Nusacoin family,",
+p2:"<strong>NuKids</strong> is a Lightning-based school wallet for students, schools, and canteens. The idea is simple: one digital wallet that accompanies a student from learning and playing, to arriving at the gate, to buying snacks at the canteen, with every movement fully visible to the school.",
+p3:"This article walks through the ecosystem flow: who is involved, what is already running, and what is still planned.",
+s1:"Three actors in the ecosystem",
+t1:"RUNNING",t2:"PLANNED",t3:"PLANNED",t4:"PLANNED",
+a1t:"Student: NuKids app on an Android phone",
+a1a:"Nusan wallet (Lightning): balance, history, and receive notifications.",
+a1b:"Claims and missions: game points and mission rewards become nusan, max. 300 per day.",
+a1c:"Send and receive between students, max. 100 thousand per day.",
+a1d:"Receive via invoice and Static Payment Code (BOLT12).",
+a1e:"Inside the app there are <strong>Learning Missions</strong> (quizzes and challenges: answer correctly, earn nusan) and <strong>Nusan Catcher</strong>, an entertainment game between lessons.",
+a2t:"School: LNSchool Dashboard on a computer",
+a2a:"Issue activation codes and register new students.",
+a2b:"Gateway to ELNUX: pay invoices from the student wallet.",
+a2c:"Monitor attendance via ID card taps at the school gate.",
+a2d:"Monitor balances and transactions of all students on one screen.",
+a3t:"Canteen: Shop with student ID card (tap)",
+a3a:"Students choose food and drinks at the canteen.",
+a3b:"Tap the ID card, wallet balance is deducted automatically.",
+a3c:"The canteen accepts nusan, no cash needed.",
+a3d:"Receipts and purchase history are recorded in the wallet.",
+a4t:"Parents: instant pocket money",
+a4a:"Parents send nusan over Lightning (ELNUX app) straight to their child's wallet.",
+s2:"The flow in 6 steps",
+l1:"Learn",l1d:"Students complete learning missions and answer quizzes.",
+l2:"Earn rewards",l2d:"Nusan rewards go into the wallet on the phone.",
+l3:"Attend",l3d:"Tap the ID card at the gate, attendance is recorded.",
+l4:"Shop",l4d:"Tap the ID card at the canteen, balance is deducted.",
+l5:"Pocket money",l5d:"Parents send nusan via Lightning.",
+l6:"Monitor",l6d:"The school monitors attendance, balances, and transactions.",
+p4:"The flow is circular: nusan earned from learning or sent by parents is spent at the canteen, the canteen summarizes its sales, and the school sees everything from one dashboard.",
+s3:"Security and control",
+h1:"Limits enforced by the system",
+h2:"Send max. 100 thousand nusan per day per student.",
+h3:"Gateway max. 10 thousand per execution.",
+h4:"Claims max. 300 per day.",
+h5:"Admin key encrypted on the server.",
+h6:"The operator stays in control.",
+s4:"Who it is for",
+u1t:"Students",u1:"Wallet and shopping.",
+u2t:"Schools",u2:"Attendance and monitoring.",
+u3t:"Canteens",u3:"Accept nusan without cash.",
+u4t:"Parents",u4:"Send instant pocket money.",
+stl:"Current status:",
+stt:"the student app is already running. The school dashboard, ID cards at the gate and canteen, and parents' pocket-money transfers are still marked as planned and under development.",
+thanks:"Thank you for following NuKids' progress. We hope this wallet will one day help schools teach children to manage their pocket money safely and transparently. 🙏",
+footerDesc:"The people's blockchain built on fair crypto principles. Decentralized, secure, and accessible to everyone.",
+footerQuickTitle:"Quick Links",footerResTitle:"Resources",footerDocsTitle:"Docs & Security",
+menuGlossary:"Glossary",menuSecure:"Secure Wallet",menuPrivacy:"Protect Privacy",
+footerCopyright:"© 2026 Nusacoin Project. Built for decentralization."}};
+const orig={};
+function switchLanguage(lang){
+ document.getElementById('btnIN').classList.toggle('active',lang==='id');
+ document.getElementById('btnEN').classList.toggle('active',lang==='en');
+ document.querySelectorAll('#nx-root [id]').forEach(function(el){
+  var k=el.id;
+  if(!(k in orig))orig[k]=el.innerHTML;
+  if(lang==='id'){el.innerHTML=orig[k]}
+  else if(translations.en[k]!==undefined){el.innerHTML=translations.en[k]}
+ });
+ document.documentElement.lang=lang;
+}
+function toggleTheme(){
+ var r=document.getElementById('nx-root');r.classList.toggle('dark-mode');
+ document.getElementById('themeIcon').className=r.classList.contains('dark-mode')?'fa-solid fa-sun':'fa-solid fa-moon';
+}
+</script>
+</body>
+</html>
