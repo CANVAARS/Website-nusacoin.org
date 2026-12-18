@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carousel Nusacoin - 6 Slide 4:5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700&display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{
+  --ink:#0F2547; --paper:#F6F1E7; --saffron:#F5B335; --teal:#0F8B85;
+  --disp:'Bricolage Grotesque','Arial Black',Arial,sans-serif;
+  --body:'Figtree','Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#1b1f2a;color:#e9e6dd;font-family:var(--body);padding:32px 24px 64px}
+header{max-width:1400px;margin:0 auto 28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+header h1{font:800 28px var(--disp)}
+header p{font-size:15px;opacity:.75;margin-top:4px;max-width:640px}
+.bar{display:flex;gap:10px;flex-wrap:wrap}
+button{font:700 15px var(--body);padding:11px 18px;border-radius:10px;border:2px solid var(--saffron);background:var(--saffron);color:var(--ink);cursor:pointer}
+button.ghost{background:transparent;color:var(--saffron)}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+button:disabled{opacity:.6;cursor:wait}
+.row{max-width:1400px;margin:0 auto;display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
+.item{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.frame{width:calc(1080px*var(--s));height:calc(1350px*var(--s));overflow:hidden;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.frame .slide{transform:scale(var(--s));transform-origin:top left}
+#holder{position:fixed;left:-12000px;top:0}
+
+/* ===== Slide ===== */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;padding:96px 84px 170px;display:flex;flex-direction:column;font-family:var(--body);font-size:34px;line-height:1.35}
+.slide.ink{background:var(--ink);color:var(--paper)}
+.slide.paper{background:var(--paper);color:var(--ink)}
+.slide.sun{background:var(--saffron);color:var(--ink)}
+.slide h1,.slide h2{font-family:var(--disp);font-weight:800;letter-spacing:-.02em}
+.slide h1{font-size:132px;line-height:.98}
+.slide h2{font-size:92px;line-height:1.02;margin-bottom:48px}
+.ink .hl{color:var(--saffron)}
+.foot{position:absolute;left:84px;right:84px;bottom:68px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:28px}
+.chain{display:flex;align-items:center}
+.chain i{display:block;width:30px;height:30px;border:5px solid currentColor}
+.chain i.on{background:currentColor}
+.chain b{display:block;width:16px;height:5px;background:currentColor}
+
+/* slide 1 */
+.bigchain{position:absolute;top:90px;right:-90px;display:flex;align-items:center}
+.bigchain i{display:block;width:210px;height:210px;border:16px solid var(--paper);opacity:.9}
+.bigchain i.on{background:var(--saffron);border-color:var(--saffron)}
+.bigchain b{display:block;width:60px;height:16px;background:var(--paper)}
+.s1 h1{margin-top:290px;font-size:94px;line-height:1.02}
+.ask{margin-top:auto;border:5px solid var(--saffron);border-radius:28px;padding:34px 40px}
+.ask p{font:700 42px/1.15 var(--disp);letter-spacing:-.01em}
+.ask span{display:block;margin-top:18px;font-weight:600;font-size:32px;color:var(--saffron)}
+
+/* slide 2 */
+.lead{font-size:44px;line-height:1.28;max-width:880px}
+.pills{margin-top:auto;display:flex;flex-direction:column;gap:20px}
+.pills div{display:flex;align-items:center;gap:26px;background:var(--ink);color:var(--paper);border-radius:22px;padding:28px 36px}
+.pills strong{font:800 44px var(--disp);min-width:330px;color:var(--saffron)}
+.pills span{font-size:30px;line-height:1.25}
+
+/* slide 3 */
+.rows{display:flex;flex-direction:column}
+.rows div{border-top:4px solid rgba(246,241,231,.35);padding:34px 0 38px}
+.rows strong{display:block;font:800 74px/1 var(--disp);color:var(--saffron);margin-bottom:14px}
+.rows span{font-size:36px;line-height:1.3;display:block;max-width:860px}
+.note{margin-top:auto;font-size:30px;opacity:.85}
+
+/* slide 4 */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.tile{border:5px solid var(--ink);border-radius:26px;padding:34px 32px 36px;min-height:370px;display:flex;flex-direction:column}
+.tile em{display:block;width:44px;height:44px;margin-bottom:26px}
+.tile strong{font:800 46px/1.05 var(--disp);margin-bottom:14px}
+.tile span{font-size:30px;line-height:1.3}
+.t1 em{background:var(--saffron)} .t2 em{background:var(--teal)} .t3 em{background:var(--ink)} .t4 em{background:var(--saffron);border:6px solid var(--ink)}
+
+/* slide 5 */
+.line{position:relative;margin-left:22px;padding-left:64px;display:flex;flex-direction:column;gap:30px}
+.line::before{content:"";position:absolute;left:14px;top:12px;bottom:12px;width:6px;background:var(--paper);opacity:.4}
+.line div{position:relative}
+.line div::before{content:"";position:absolute;left:-64px;top:6px;width:34px;height:34px;background:var(--ink);border:6px solid var(--saffron)}
+.line div.last::before{background:var(--saffron)}
+.line strong{display:block;font:800 44px/1.05 var(--disp);margin-bottom:6px}
+.line span{font-size:30px;opacity:.85;line-height:1.28;display:block}
+
+/* slide 6 */
+.steps{display:flex;flex-direction:column;gap:22px}
+.steps div{display:flex;gap:28px;align-items:center}
+.steps b{flex:none;width:84px;height:84px;background:var(--ink);color:var(--saffron);display:flex;align-items:center;justify-content:center;font:800 48px var(--disp)}
+.steps span{font-size:42px;font-weight:700;line-height:1.15}
+.cta{margin-top:auto;background:var(--ink);color:var(--paper);border-radius:28px;padding:40px 44px}
+.cta p{font:800 50px/1.1 var(--disp);letter-spacing:-.01em}
+.cta span{display:block;margin-top:18px;font-size:32px;color:var(--saffron);font-weight:600}
+[contenteditable]:focus{outline:3px dashed rgba(245,179,53,.9);outline-offset:6px}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Carousel Nusacoin, 6 slide 4:5</h1>
+    <p>Ukuran 1080 x 1350 px. Klik teks pada slide untuk mengubah isinya (misalnya menambah angka suplai), lalu unduh sebagai PNG.</p>
+  </div>
+  <div class="bar">
+    <button id="all">Unduh semua (6 PNG)</button>
+  </div>
+</header>
+
+<div class="row" id="row">
+
+<!-- 1 HOOK -->
+<div class="item"><div class="frame"><div class="slide ink s1" data-n="1">
+  <div class="bigchain"><i></i><b></b><i></i><b></b><i class="on"></i></div>
+  <h1 contenteditable="true">Setahun lalu cuma ide.<br><span class="hl">Sekarang punya blockchain sendiri.</span></h1>
+  <div class="ask" contenteditable="true">
+    <p>Menurutmu, crypto buatan anak bangsa bisa bertahan?</p>
+    <span>Tulis jawabanmu di komentar 👇</span>
+  </div>
+  <div class="foot"><div class="chain"><i class="on"></i><b></b><i></i><b></b><i></i><b></b><i></i><b></b><i></i><b></b><i></i></div><span>geser</span></div>
+</div></div><button class="ghost" data-i="0">Unduh slide 1</button></div>
+
+<!-- 2 APA ITU -->
+<div class="item"><div class="frame"><div class="slide paper" data-n="2">
+  <h2 contenteditable="true">Apa itu Nusacoin?</h2>
+  <p class="lead" contenteditable="true">NUX adalah koin dari jaringan Nusachain, blockchain yang berdiri sendiri dan bisa kamu tambang, kirim, dan telusuri transaksinya.</p>
+  <div class="pills" contenteditable="true">
+    <div><strong>NusaScan</strong><span>Explorer untuk cek blok dan transaksi</span></div>
+    <div><strong>Nusa Wallet</strong><span>Dompet untuk simpan dan kirim NUX</span></div>
+    <div><strong>Mining</strong><span>Amankan jaringan, dapat reward blok</span></div>
+  </div>
+  <div class="foot"><div class="chain"><i></i><b></b><i class="on"></i><b></b><i></i><b></b><i></i><b></b><i></i><b></b><i></i></div><span>geser</span></div>
+</div></div><button class="ghost" data-i="1">Unduh slide 2</button></div>
+
+<!-- 3 TOKENOMICS -->
+<div class="item"><div class="frame"><div class="slide ink" data-n="3">
+  <h2 contenteditable="true">Langka sejak dirancang</h2>
+  <div class="rows" contenteditable="true">
+    <div><strong>Suplai terbatas</strong><span>Jumlah NUX punya batas total, tidak bisa dicetak sesuka hati.</span></div>
+    <div><strong>Reward blok</strong><span>NUX baru lahir lewat mining, sebagai imbalan menjaga jaringan.</span></div>
+    <div><strong>Halving</strong><span>Reward dipangkas berkala, sehingga laju NUX baru makin pelan.</span></div>
+  </div>
+  <p class="note" contenteditable="true">Tebak: berapa suplai total NUX? Jawab di komentar.</p>
+  <div class="foot"><div class="chain"><i></i><b></b><i></i><b></b><i class="on"></i><b></b><i></i><b></b><i></i><b></b><i></i></div><span>geser</span></div>
+</div></div><button class="ghost" data-i="2">Unduh slide 3</button></div>
+
+<!-- 4 EKOSISTEM -->
+<div class="item"><div class="frame"><div class="slide paper" data-n="4">
+  <h2 contenteditable="true">Bukan cuma koin, tapi ekosistem</h2>
+  <div class="grid" contenteditable="true">
+    <div class="tile t1"><em></em><strong>Nusa Wallet</strong><span>Dompet NUX yang jadi pintu masuk ke semua tools.</span></div>
+    <div class="tile t2"><em></em><strong>ELNUX miniPOS</strong><span>Kasir toko dengan poin loyalitas pelanggan.</span></div>
+    <div class="tile t3"><em></em><strong>NuKids</strong><span>Kartu pintar siswa untuk saldo, kantin, dan absensi.</span></div>
+    <div class="tile t4"><em></em><strong>Taobot App</strong><span>Aplikasi wallet serbaguna untuk nonton TV dan live event lainnya.</span></div>
+  </div>
+  <div class="foot"><div class="chain"><i></i><b></b><i></i><b></b><i></i><b></b><i class="on"></i><b></b><i></i><b></b><i></i></div><span>geser</span></div>
+</div></div><button class="ghost" data-i="3">Unduh slide 4</button></div>
+
+<!-- 5 PERJALANAN -->
+<div class="item"><div class="frame"><div class="slide ink" data-n="5">
+  <h2 contenteditable="true">Satu tahun, banyak yang sudah jalan</h2>
+  <div class="line" contenteditable="true">
+    <div><strong>1 Des 2025</strong><span>Nusacoin mulai berjalan</span></div>
+    <div><strong>Explorer dan wallet</strong><span>NusaScan dan Nusa Wallet bisa dipakai</span></div>
+    <div><strong>Nusacoin Core</strong><span>Tersedia untuk Android, Windows, Linux, dan Mac</span></div>
+    <div><strong>Masuk dunia nyata</strong><span>ELNUX untuk toko, NuKids untuk sekolah</span></div>
+    <div><strong>Tools komunitas</strong><span>Tiket, kartu wallet, vanity address, dan lainnya</span></div>
+    <div class="last"><strong>1 Des 2026</strong><span>Satu tahun Nusacoin</span></div>
+  </div>
+  <div class="foot"><div class="chain"><i></i><b></b><i></i><b></b><i></i><b></b><i></i><b></b><i class="on"></i><b></b><i></i></div><span>geser</span></div>
+</div></div><button class="ghost" data-i="4">Unduh slide 5</button></div>
+
+<!-- 6 CTA -->
+<div class="item"><div class="frame"><div class="slide sun" data-n="6">
+  <h2 contenteditable="true">Giliran kamu mencoba</h2>
+  <div class="steps" contenteditable="true">
+    <div><b>1</b><span>Pasang Nusa Wallet</span></div>
+    <div><b>2</b><span>Terima NUX pertamamu</span></div>
+    <div><b>3</b><span>Coba mining dan pantau di NusaScan</span></div>
+  </div>
+  <div class="cta" contenteditable="true">
+    <p>Fitur Nusacoin mana yang paling kamu tunggu?</p>
+    <span>Komentar di bawah, simpan, dan bagikan ke temanmu.</span>
+  </div>
+  <div class="foot"><div class="chain"><i></i><b></b><i></i><b></b><i></i><b></b><i></i><b></b><i></i><b></b><i class="on"></i></div><span>@nusacoin</span></div>
+</div></div><button class="ghost" data-i="5">Unduh slide 6</button></div>
+
+</div>
+<div id="holder"></div>
+
+<script>
+const row=document.getElementById('row');
+function fit(){
+  const s=Math.min(0.4,(window.innerWidth-48)/1080);
+  row.style.setProperty('--s',s);
+}
+fit();addEventListener('resize',fit);
+
+async function dl(i){
+  const src=document.querySelectorAll('.slide')[i];
+  const holder=document.getElementById('holder');
+  const clone=src.cloneNode(true);
+  clone.style.transform='none';
+  clone.querySelectorAll('[contenteditable]').forEach(e=>e.removeAttribute('contenteditable'));
+  holder.appendChild(clone);
+  try{
+    if(document.fonts&&document.fonts.ready) await document.fonts.ready;
+    const c=await html2canvas(clone,{scale:1,width:1080,height:1350,useCORS:true,backgroundColor:null});
+    const a=document.createElement('a');
+    a.download='nusacoin-slide-'+(i+1)+'.png';
+    a.href=c.toDataURL('image/png');
+    document.body.appendChild(a);a.click();a.remove();
+  }catch(e){
+    alert('Gagal membuat PNG. Pastikan koneksi internet aktif agar pustaka dan font termuat, lalu coba lagi.');
+    console.error(e);
+  }finally{
+    holder.removeChild(clone);
+  }
+}
+document.querySelectorAll('button[data-i]').forEach(b=>b.addEventListener('click',()=>dl(+b.dataset.i)));
+document.getElementById('all').addEventListener('click',async e=>{
+  const b=e.currentTarget;b.disabled=true;
+  for(let i=0;i<6;i++){b.textContent='Mengunduh '+(i+1)+'/6...';await dl(i);await new Promise(r=>setTimeout(r,500));}
+  b.textContent='Unduh semua (6 PNG)';b.disabled=false;
+});
+</script>
+</body>
+</html>
