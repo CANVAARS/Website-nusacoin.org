@@ -43,6 +43,11 @@ textarea{min-height:70px}
 .msg{padding:10px 12px;border-radius:8px;margin-top:10px;border:1px solid var(--bd);white-space:pre-wrap;word-break:break-word}
 .ok{color:var(--ok);border-color:var(--ok)}.bad{color:var(--bad);border-color:var(--bad)}
 .hide{display:none}
+.sw{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 12px;font-size:.85rem;cursor:pointer}
+.sw input{appearance:none;-webkit-appearance:none;width:42px;height:24px;padding:0;margin:0;border-radius:12px;border:0;background:var(--mut);position:relative;cursor:pointer;flex:none}
+.sw input::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .15s}
+.sw input:checked{background:var(--pri)}
+.sw input:checked::after{left:21px}
 #sheet{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
 .tk{background:#fff8e1;color:#3e2723;border:3px double var(--red);border-radius:12px;padding:10px;text-align:center;break-inside:avoid}
 .tk h3{margin:0;color:var(--red);font-size:1rem}.tk .no{font-size:.8rem}.tk .ucap{font-size:.85rem;margin:4px 0;font-style:italic}.tk .untuk{font-weight:700}
@@ -60,6 +65,7 @@ textarea{min-height:70px}
 <div class="wrap">
 <h1>Angpao / THR Digital Nusachain</h1>
 <p class="sub">Tiap amplop adalah satu UTXO di alamat uniknya, dengan kunci di dalam QR. Penerima memindai QR dan menarik isinya ke alamat sendiri. Nominal bisa sama untuk semua, atau diacak dengan total tetap. Amplop yang sudah dibuka tidak bisa dibuka lagi.</p>
+<label class="sw"><input type="checkbox" role="switch" id="swApi" onchange="gantiApi()"><span>Switch API: <b id="apiNama">book.taobot.org</b></span></label>
 <div class="tabs"><button id="tabA" onclick="show('A')">Siapkan</button><button id="tabB" class="alt" onclick="show('B')">Buka Amplop</button><button id="tabC" class="alt" onclick="show('C')">Status</button></div>
 
 <section id="A">
@@ -132,7 +138,8 @@ textarea{min-height:70px}
 </div>
 
 <script>
-const API_BASE = 'https://explorer.nusacoin.org', NODE_API = 'https://api.nusacoin.org';
+const API_HOSTS = ['book.taobot.org', 'explorer.nusacoin.org'], NODE_API = 'https://api.nusacoin.org';
+let API_BASE = 'https://' + API_HOSTS[0];
 const DUST_SATS = 546, MIN_FEE = 10000, TAG = 'NUXANGPAO1|', PAD = 11000;
 const $ = id => document.getElementById(id);
 const NP = { bech32: 'nu', pubKeyHash: 0x35, scriptHash: 0x4b, wif: 0x57 };
@@ -760,6 +767,18 @@ async function tarikKembali() {
   note('msgC', gagal ? 'bad' : 'ok', 'Ditarik kembali: ' + ok + ' amplop (' + fmtNux(total) + ' NUX)\nSudah dibuka atau kosong: ' + kosong + '\nGagal: ' + gagal + (gagal ? '\nJalankan lagi untuk mencoba ulang yang gagal.' : ''));
   setTimeout(refreshBalance, 3000);
 }
+function pakaiApi(i) {
+  API_BASE = 'https://' + API_HOSTS[i];
+  $('swApi').checked = i === 1;
+  $('apiNama').textContent = API_HOSTS[i];
+}
+function gantiApi() {
+  const i = $('swApi').checked ? 1 : 0;
+  pakaiApi(i);
+  try { localStorage.setItem('nuxangpao.api', String(i)); } catch (e) {}
+  if (live.address) { refreshBalance(); muatUtxo(); }
+}
+try { pakaiApi(localStorage.getItem('nuxangpao.api') === '1' ? 1 : 0); } catch (e) { pakaiApi(0); }
 ubahMode();
 </script>
 </body>
